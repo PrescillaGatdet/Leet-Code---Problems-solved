@@ -1,0 +1,27 @@
+class Solution(object):
+    def mergeAlternately(self, word1, word2):
+        """
+        :type word1: str
+        :type word2: str
+        :rtype: str
+        """
+        word1 = input("Enter the first word:")
+        word2 = input("Enter the second word:")
+
+        resurt = []
+
+        n = min(len(word1)), len(word2))
+        
+        for i in range(n):
+            result.append(word1[i])
+            result.append(word2[i])
+
+            
+        result.append(word1[n:])
+        result.append(word2[n:])
+
+        return "" .join(result)
+
+        print(f"Mergedd result:{mergeAlternately( word1, word2)}")
+        
+
